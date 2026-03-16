@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: Instagram_Project
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+security:
+  secret:
+    key: java20
+
+server:
+  port: 9090
